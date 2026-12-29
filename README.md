@@ -1,4 +1,4 @@
-# Akademik Atıf ve Araştırma Paketi (`academic-research-suite`)
+# Citatıf (`citatif`)
 
 Türkçe ve uluslararası akademik atıf taraması, atıf grafiği analizi, iki aşamalı sistematik literatür incelemesi ve üniversite VETİS veritabanı erişimini tek bir taşınabilir Antigravity eklentisi (plugin) altında birleştirir.
 
@@ -21,20 +21,20 @@ Türkçe ve uluslararası akademik atıf taraması, atıf grafiği analizi, iki 
 ### GitHub ile (önerilen)
 - **macOS / Linux:**
   ```bash
-  git clone https://github.com/aliakdeniz2763/academic-research-suite.git ~/.gemini/config/plugins/academic-research-suite
+  git clone https://github.com/aliakdeniz2763/citatif.git ~/.gemini/config/plugins/citatif
   ```
 - **Windows (PowerShell):**
   ```powershell
-  git clone https://github.com/aliakdeniz2763/academic-research-suite.git "$env:USERPROFILE\.gemini\config\plugins\academic-research-suite"
+  git clone https://github.com/aliakdeniz2763/citatif.git "$env:USERPROFILE\.gemini\config\plugins\citatif"
   ```
 - Sonraki güncellemeleri çekmek için eklenti klasörü içinde `git pull` çalıştırmanız yeterlidir.
 
 ### Klasör kopyalayarak
-Tek yapmanız gereken **`academic-research-suite`** klasörünün tamamını kopyalamaktır:
+Tek yapmanız gereken **`citatif`** klasörünün tamamını kopyalamaktır:
 
 1. Yeni bilgisayarda şu dizine yapıştırın:
-   - **macOS / Linux:** `~/.gemini/config/plugins/academic-research-suite/`
-   - **Windows:** `%USERPROFILE%\.gemini\config\plugins\academic-research-suite\`
+   - **macOS / Linux:** `~/.gemini/config/plugins/citatif/`
+   - **Windows:** `%USERPROFILE%\.gemini\config\plugins\citatif\`
 2. Antigravity'yi açın (veya eklenti listesini yenileyin). 5 skill tek seferde ve varsayılan olarak etkin şekilde yüklenir.
 
 ## Gizlilik Notu

@@ -21,7 +21,7 @@ Tüm teknik API ayrıntıları, hız sınırları, öğrenilen tuzaklar, sorgu m
 
 ### 1. Hedef Eser Üstverisini Kesinleştir
 - Eserin OpenAlex kimliğini (`W...`), atıf sayısını, özetini, dış kimliklerini (DOI/arXiv/PMID) ve açık erişim PDF bağlantılarını hızlıca bulmak için kurulu `scholar-search` becerisini (`dsebastien/ai-skill-scholar`) çalıştır:
-  `python3 ~/.gemini/config/plugins/academic-research-suite/skills/scholar-search/scripts/scholar_search.py "<başlık / yazar>" --limit 25`
+  `python3 ~/.gemini/config/plugins/citatif/skills/scholar-search/scripts/scholar_search.py "<başlık / yazar>" --limit 25`
 - Kullanıcının verdiği künyeden (ve gerekirse DOI/DergiPark/OpenAlex sorgularıyla) şu alanları netleştir:
   - Yazar ad/soyadı, ORCID, kurum
   - Türkçe ve varsa İngilizce başlık
@@ -35,7 +35,7 @@ Tüm teknik API ayrıntıları, hız sınırları, öğrenilen tuzaklar, sorgu m
   1. **DergiPark Resmi JSON Arama API (`/tr/search/api/article`):** `kaynakça:` alan etiketi, tam/kısmi başlık, DOI son eki, soyad/harf hataları (`Akdemiz`, `Akdenız`), Türkçe karaktersiz/ASCII yazım, tarih aralığı sapmaları (`±1 yıl`), Chicago kısaltmalı sayfa aralığı (`123-37` vs `123-137`), farklı atıf sistemleri (APA, Chicago, İSNAD, dipnot) ve `orcid:` / `yazar:` (öz-atıf kontrolü). İstekler arasında **en az 2.2 saniye** bekle.
   2. **OpenAlex (`scholar-citations` & `scholar-search` + `fulltext.search`):**
      - Önce kurulu `scholar-citations` becerisini (`dsebastien/ai-skill-scholar`) kullanarak doğrudan atıf grafiğini (`citations` / `references` / `both`; kullanıcı belirli bir yıl soruyorsa `--min-year YYYY`) otomatik hız sınırı (5 istek/sn) ile çek:
-       `python3 ~/.gemini/config/plugins/academic-research-suite/skills/scholar-citations/scripts/scholar_citations.py citations <DOI_VEYA_OPENALEX_ID> --limit 200`
+       `python3 ~/.gemini/config/plugins/citatif/skills/scholar-citations/scripts/scholar_citations.py citations <DOI_VEYA_OPENALEX_ID> --limit 200`
      - Bu çıktı OpenAlex'in yapılandırılmış atıf grafiğini ve üstverisini sağlar; **buna ek olarak** Türkçe dergiler, kitaplar, yanlış harfli/bağlanmamış atıflar ve tam metin doğrulaması için DergiPark `kaynakça:` API, OpenAlex `filter=fulltext.search:...` (yayın yılından bugüne), `filter=author.orcid:<ORCID>` (öz-atıf), Google Books, Crossref, Semantic Scholar, TR Dizin ve PDF metin doğrulaması birlikte çalıştırılır.
   3. **Crossref Polite API (`?mailto=...`), Semantic Scholar Graph API, OpenCitations API, TR Dizin API, Google Books API, TÜBİTAK Aperta, Zenodo, DataCite.**
   4. **SOBIAD / Acarindex:** Yalnızca herkese açık erişimi nazikçe kontrol et; oturum/üyelik duvarı varsa aşmaya çalışma ve durumu not et.

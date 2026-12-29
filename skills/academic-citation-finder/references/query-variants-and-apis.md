@@ -37,13 +37,13 @@ Bu belge, Türkçe ve uluslararası akademik yayınlara yapılan atıfları (yan
 
 - **`scholar-search` (eser bulma, atıf sayısı, özet ve açık erişim PDF):**
   ```bash
-  python3 ~/.gemini/config/plugins/academic-research-suite/skills/scholar-search/scripts/scholar_search.py "<başlık veya yazar>" --limit 25
+  python3 ~/.gemini/config/plugins/citatif/skills/scholar-search/scripts/scholar_search.py "<başlık veya yazar>" --limit 25
   ```
   Bayraklar: `--limit N` (1–200), `--year YYYY|YYYY-YYYY`, `--venue NAME`, `--concepts NAME`, `--min-citations N`, `--open-access`.
 - **`scholar-citations` (atıf grafiği: `references` / `citations` / `both`):**
   ```bash
-  python3 ~/.gemini/config/plugins/academic-research-suite/skills/scholar-citations/scripts/scholar_citations.py citations <DOI_VEYA_OPENALEX_ID> --limit 200
-  python3 ~/.gemini/config/plugins/academic-research-suite/skills/scholar-citations/scripts/scholar_citations.py citations <DOI_VEYA_OPENALEX_ID> --min-year 2026 --limit 100
+  python3 ~/.gemini/config/plugins/citatif/skills/scholar-citations/scripts/scholar_citations.py citations <DOI_VEYA_OPENALEX_ID> --limit 200
+  python3 ~/.gemini/config/plugins/citatif/skills/scholar-citations/scripts/scholar_citations.py citations <DOI_VEYA_OPENALEX_ID> --min-year 2026 --limit 100
   ```
   Bayraklar: `--limit N`, `--min-year YYYY`, `--min-citations N`. (DOI, `doi:...`, OpenAlex `W...` ID, arXiv ID, `pmid:...` veya URL kabul eder.)
 
