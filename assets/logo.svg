@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" fill="none">
+  <!-- Safe ~10% margin (content fits inside 14..114) -->
+  <!-- Rounded badge background in deep indigo/slate with crisp border for both light & dark themes -->
+  <rect x="14" y="14" width="100" height="100" rx="22" fill="#1E3A5F" stroke="#60A5FA" stroke-width="3"/>
+  <!-- Open book pages -->
+  <path d="M30 42C30 39.8 31.8 38 34 38H55C60.5 38 64 41.2 64 46V84C64 80.5 60.5 78 55 78H34C31.8 78 30 76.2 30 74V42Z" fill="#F8FAFC"/>
+  <path d="M98 42C98 39.8 96.2 38 94 38H73C67.5 38 64 41.2 64 46V84C64 80.5 67.5 78 73 78H94C96.2 78 98 76.2 98 74V42Z" fill="#E2E8F0"/>
+  <!-- Book spine divider -->
+  <line x1="64" y1="45" x2="64" y2="85" stroke="#1E3A5F" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Text lines on left page -->
+  <line x1="38" y1="50" x2="56" y2="50" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="38" y1="59" x2="54" y2="59" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <line x1="38" y1="68" x2="52" y2="68" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <!-- Text lines on right page -->
+  <line x1="72" y1="50" x2="88" y2="50" stroke="#64748B" stroke-width="3" stroke-linecap="round"/>
+  <line x1="72" y1="59" x2="85" y2="59" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <!-- Magnifying glass (citation discovery accent) -->
+  <circle cx="84" cy="79" r="14" fill="#1E3A5F" stroke="#FBBF24" stroke-width="4.5"/>
+  <circle cx="84" cy="79" r="7.5" fill="#0F172A" opacity="0.25"/>
+  <line x1="94.5" y1="89.5" x2="105" y2="100" stroke="#FBBF24" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Subtle citation quote marks inside lens -->
+  <circle cx="81.5" cy="79" r="2" fill="#FDE68A"/>
+  <circle cx="87" cy="79" r="2" fill="#FDE68A"/>
+</svg>
