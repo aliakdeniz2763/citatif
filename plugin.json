@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "repository": "https://github.com/aliakdeniz2763/citatif",
   "description": "Türkçe ve uluslararası akademik atıf taraması (DergiPark, OpenAlex, Crossref, TR Dizin, SOBİAD, BookCites, WOS, Scopus), iki aşamalı literatür incelemesi ve VETİS kurumsal veritabanı erişimini tek pakette birleştirir.",
-  "logo": "assets/logo.svg",
+  "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Şu eserime gelen tüm Türkçe ve uluslararası atıfları bulup doğrula",
     "Bu araştırma sorusu için iki aşamalı sistematik literatür taraması başlat",
